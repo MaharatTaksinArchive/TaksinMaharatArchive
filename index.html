@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมเด็จพระเจ้าตากสินมหาราช - ห้องสมุดออนไลน์ | Taksin Maharaj Museum & Library</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-book"></i>
+                <span>สมเด็จพระเจ้าตากสิน</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-page="home">🏠 หน้าแรก</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#biography" class="nav-link" data-page="biography">📖 ประวัติศาสตร์</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#opac" class="nav-link" data-page="opac">📚 ห้องสมุดออนไลน์</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#stories" class="nav-link" data-page="stories">🎭 เรื่องเล่า</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-page="contact">📧 ติดต่อเรา</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-content">
+        
+        <!-- HOME PAGE -->
+        <section id="home" class="page active">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">สมเด็จพระเจ้าตากสินมหาราช</h1>
+                    <p class="hero-subtitle">กษัตริย์ผู้ก่อสร้างกรุงธนบุรี ผู้กู้ชาติไทย</p>
+                    <button class="cta-button" onclick="navigatePage('biography')">
+                        <i class="fas fa-arrow-right"></i> เรียนรู้เพิ่มเติม
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h2>🎯 บริการของเรา</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-scroll"></i>
+                        <h3>ประวัติศาสตร์</h3>
+                        <p>เรียนรู้เกี่ยวกับชีวิตและผลงานของพระเจ้าตากสินมหาราช</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-book-open"></i>
+                        <h3>ห้องสมุดออนไลน์</h3>
+                        <p>ค้นหาและยืมหนังสือแบบดิจิทัล พร้อมระบบ OPAC</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-theater-masks"></i>
+                        <h3>เรื่องเล่า</h3>
+                        <p>ฟังตำนาน เรื่องราว และมูลค่าทางประวัติศาสตร์</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-building"></i>
+                        <h3>พิพิธภัณฑ์</h3>
+                        <p>ข้อมูลเกี่ยวกับพิพิธภัณฑ์สมเด็จพระเจ้าตากสินมหาราช</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="intro-section">
+                <h2>ยินดีต้อนรับ</h2>
+                <p>เว็บไซต์นี้เป็นแหล่งรวมความรู้เกี่ยวกับประวัติศาสตร์สมเด็จพระเจ้าตากสินมหาราช กษัตริย์ผู้ก่อสร้างกรุงธนบุรี และเป็นหน้าหลักของห้องสมุดประชาชน "เฉลิมราชกุมารี" อำเภอเมืองตาก จังหวัดตาก</p>
+                <p>คุณสามารถค้นหาหนังสือ เรียนรู้ประวัติศาสตร์ และปรึกษาเกี่ยวกับบริการห้องสมุดของเรา</p>
+            </div>
+        </section>
+
+        <!-- BIOGRAPHY PAGE -->
+        <section id="biography" class="page">
+            <div class="page-header">
+                <h1>📖 ประวัติศาสตร์สมเด็จพระเจ้าตากสินมหาราช</h1>
+                <p class="subtitle">กษัตริย์ผู้ก่อสร้างกรุงธนบุรี (พ.ศ. 2308 - 2325)</p>
+            </div>
+
+            <div class="biography-content">
+                <!-- Introduction -->
+                <div class="bio-section">
+                    <h2>👑 บทนำ</h2>
+                    <p>สมเด็จพระเจ้าตากสินมหาราช (พ.ศ. 2308 - 2325) เป็นกษัตริย์องค์ที่ 1 ของราชวงศ์จักรี ผู้ก่อตั้งอาณาจักรสยาม (ประเทศไทย) ใหม่และผู้กู้ชาติไทยจากเศรษฐรา บรรพชน ปัจจุบัน เขาขึ้นครองราชย์ เป็นพระมหากษัตริย์ของอาณาจักรสยาม ตั้งแต่ปี พ.ศ. 2325 ถึง ปี พ.ศ. 2367</p>
+                </div>
+
+                <!-- Section 1: Early Life -->
+                <div class="bio-section">
+                    <h2>🎯 ชีวิตตั้งแต่เยาว์วัย</h2>
+                    <p>สมเด็จพระเจ้าตากสินมหาราช เกิดในปี พ.ศ. 2308 เป็นบุตรชายของพระยาตากสิน วรเศรษฐ และคุณหญิงจันทร์ เขาได้รับการศึกษาอย่างดีและเรียนรู้ศิลปะการต่อสู้ รวมทั้งการปกครองระบบ</p>
+                    <p>ในระหว่างสมัยอยุธยา เขาได้เห็นความเสื่อมลงของอาณาจักร และเมื่ออายุ 16 ปี เขาได้เข้ากับกองทัพเพื่อต่อสู้กับเศรษฐรา</p>
+                </div>
+
+                <!-- Section 2: Military Career -->
+                <div class="bio-section">
+                    <h2>⚔️ อาชีพทางทหาร</h2>
+                    <p>สมเด็จพระเจ้าตากสินมหาราช ได้รับความสนใจและการเลื่อนขั้นอย่างรวดเร็วในกองทัพอยุธยา เขาได้แสดงความสามารถทางการทหารอย่างชาญฉลาด</p>
+                    <p>เขาเป็นศิษย์ของพระยาจักรีวองศ์ (ต่อมาเป็นสมเด็จพระเจ้าจักรีมหาราช) และได้ชื่อว่าเป็นนายพลที่มีชั้นเชิงในการทำสงครามมากที่สุด</p>
+                </div>
+
+                <!-- Section 3: Founding Thonburi -->
+                <div class="bio-section">
+                    <h2>🏰 การก่อสร้างกรุงธนบุรี</h2>
+                    <p>หลังจากการตกของกรุงอยุธยา ในปี พ.ศ. 2310 สมเด็จพระเจ้าตากสินมหาราช ได้นำกองทัพหนีจากเศรษฐรา และตัดสินใจสร้างกรุงธนบุรีขึ้นใหม่ที่ริมแม่น้ำเจ้าพระยา เป็นศูนย์กลางการปกครอง</p>
+                    <p>เขาได้ทำการติดตั้งป้อมปราการและสร้างระบบป้องกัน เพื่อรับมือกับการรุกรานของเศรษฐรา</p>
+                </div>
+
+                <!-- Section 4: Major Accomplishments -->
+                <div class="bio-section">
+                    <h2>🌟 ผลงานสำคัญ</h2>
+                    <div class="accomplishments-list">
+                        <div class="accomplishment-item">
+                            <h3>✅ การกู้ชาติและการแข่งขันกับเศรษฐรา</h3>
+                            <p>สมเด็จพระเจ้าตากสินมหาราช ได้ผ่านการต่อสู้ยาวนานกับเศรษฐรา และสามารถขยายดินแดนของสยาม ในที่สุด เขาได้ชนะ และเศรษฐราเลิกท่วมเมือง</p>
+                        </div>
+                        <div class="accomplishment-item">
+                            <h3>✅ การสร้างกรุงธนบุรี</h3>
+                            <p>สร้างเมืองใหม่ที่มีป้อมปราการและระบบปกครองที่มั่นคง เป็นจุดเริ่มต้นของราชวงศ์จักรี</p>
+                        </div>
+                        <div class="accomplishment-item">
+                            <h3>✅ การฟื้นฟูศาสนา</h3>
+                            <p>ส่งเสริมศาสนาพุทธศาสนา และสร้างวัด ตลาด และสถาบันต่างๆ เพื่อให้เมืองมีความเป็นสัตว์ศาสนา</p>
+                        </div>
+                        <div class="accomplishment-item">
+                            <h3>✅ การขยายประเทศ</h3>
+                            <p>ขยายอาณาเขต และยืนยันความเป็นอิสระของสยาม ปฏิเสธการครอบครองของพิรมพ์ระหว่างประเทศ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 5: Legacy -->
+                <div class="bio-section">
+                    <h2>🎖️ มรดกและการสถาปนา</h2>
+                    <p>สมเด็จพระเจ้าตากสินมหาราช ได้ละเว้นแค่ 42 ปี จนกระทั่งเสียชีวิตในปี พ.ศ. 2325 อายุ 51 ปี</p>
+                    <p>แม้เวลาการปกครองของพระองค์ไม่นานนัก แต่การทำงานของพระองค์ได้สร้างรากฐานให้แก่ประเทศไทยสมัยใหม่ ตั้งแต่การทหารไปจนถึงศิลปะและศาสนา</p>
+                    <p>วันนี้ สมเด็จพระเจ้าตากสินมหาราช ยังคงเป็นสัญลักษณ์ของชาติไทย และมีการนับถือเป็นคุณประโยชน์ของการกู้ชาติ</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- OPAC PAGE (Online Library) -->
+        <section id="opac" class="page">
+            <div class="page-header">
+                <h1>📚 ห้องสมุดออนไลน์ (OPAC)</h1>
+                <p class="subtitle">ค้นหาและยืมหนังสือจากห้องสมุดประชาชน "เฉลิมราชกุมารี"</p>
+            </div>
+
+            <div class="opac-container">
+                <!-- Search Section -->
+                <div class="search-section">
+                    <div class="search-box">
+                        <input 
+                            type="text" 
+                            id="searchInput" 
+                            class="search-input" 
+                            placeholder="ค้นหาหนังสือตามชื่อ ผู้แต่ง หรือหมวดหมู่..."
+                        >
+                        <button class="search-btn" onclick="searchBooks()">
+                            <i class="fas fa-search"></i> ค้นหา
+                        </button>
+                    </div>
+
+                    <!-- Filter Section -->
+                    <div class="filter-section">
+                        <h3>กรองตามหมวดหมู่</h3>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+                            <button class="filter-btn" data-filter="history">ประวัติศาสตร์</button>
+                            <button class="filter-btn" data-filter="biography">บุคคลสำคัญ</button>
+                            <button class="filter-btn" data-filter="literature">วรรณกรรม</button>
+                            <button class="filter-btn" data-filter="science">วิทยาศาสตร์</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Books List -->
+                <div class="books-grid" id="booksGrid">
+                    <!-- Books will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- STORIES PAGE -->
+        <section id="stories" class="page">
+            <div class="page-header">
+                <h1>🎭 เรื่องเล่า และตำนาน</h1>
+                <p class="subtitle">เรื่องราวและมูลค่าทางประวัติศาสตร์ของสมเด็จพระเจ้าตากสินมหาราช</p>
+            </div>
+
+            <div class="stories-container" id="storiesContainer">
+                <!-- Stories will be loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="page">
+            <div class="page-header">
+                <h1>📧 ติดต่อเรา</h1>
+                <p class="subtitle">ติดต่อห้องสมุดประชาชน "เฉลิมราชกุมารี"</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>ข้อมูลติดต่อ</h2>
+                    <div class="info-item">
+                        <i class="fas fa-building"></i>
+                        <div>
+                            <h3>สถานที่</h3>
+                            <p>ห้องสมุดประชาชน "เฉลิมราชกุมารี"</p>
+                            <p>อำเภอเมืองตาก จังหวัดตาก 63000</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>โทรศัพท์</h3>
+                            <p>055-511-XXX</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>อีเมล</h3>
+                            <p>library@taktak.go.th</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>เวลาเปิด-ปิด</h3>
+                            <p>วันจันทร์ - วันศุกร์ 08:00 - 18:00 น.</p>
+                            <p>วันเสาร์ - วันอาทิตย์ 09:00 - 17:00 น.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <h2>ติดตามเรา</h2>
+                    <p>ติดตามข่าวสาร อัพเดตหนังสือเล่มใหม่ และกิจกรรมของห้องสมุด</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/Booktaktak/?locale=th_TH" target="_blank" class="social-btn">
+                            <i class="fab fa-facebook"></i> Facebook
+                        </a>
+                        <a href="#" class="social-btn">
+                            <i class="fab fa-line"></i> LINE
+                        </a>
+                        <a href="#" class="social-btn">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>ส่งข้อความถึงเรา</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">ชื่อ-สกุล</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">อีเมล</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">เรื่อง</label>
+                        <input type="text" id="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">ข้อความ</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">ส่งข้อความ</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>เกี่ยวกับเว็บไซต์</h3>
+                <p>เว็บไซต์นี้จัดทำโดยบรรณารักษ์ห้องสมุดประชาชน "เฉลิมราชกุมารี" เพื่อให้ความรู้เกี่ยวกับสมเด็จพระเจ้าตากสินมหาราช และบริการห้องสมุดออนไลน์</p>
+            </div>
+            <div class="footer-section">
+                <h3>ลิงก์ด่วน</h3>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#biography">ประวัติศาสตร์</a></li>
+                    <li><a href="#opac">ห้องสมุดออนไลน์</a></li>
+                    <li><a href="#stories">เรื่องเล่า</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>ติดต่อเรา</h3>
+                <p>อำเภอเมืองตาก จังหวัดตาก 63000</p>
+                <p>☎️ 055-511-XXX</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2567 ห้องสมุดประชาชน "เฉลิมราชกุมารี" | สมเด็จพระเจ้าตากสินมหาราช Museum & Library</p>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
